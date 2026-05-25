@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Shoes Palace | Premium D2C Footwear</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<!-- ── ANNOUNCEMENT BAR ── -->
+<div class="announcement-bar">
+    🔥 FLASH SALE: UP TO 70% OFF ON PREMIUM FOOTWEAR | FREE SHIPPING OVER RS. 3000
+</div>
+
+<!-- ── NAVIGATION HEADER ── -->
+<header>
+    <div class="header-inner">
+        <div class="mobile-menu-btn">
+            <i data-lucide="menu" width="24" height="24"></i>
+        </div>
+        <div class="logo">
+            <a href="#" class="logo-text">Modern Shoes<br>Palace</a>
+        </div>
+        <nav class="main-nav">
+            <a href="#" class="home">Home</a>
+            <a href="#sales-section" class="sale">Sale</a>
+            <a href="#special-carousel">Collections</a>
+            <a href="#men-section">Men</a>
+            <a href="#women-section">Women</a>
+            <a href="#about-section">About</a>
+            <a href="#location-section">Contact Us</a>
+            
+           
+        </nav>
+        <div class="header-actions">
+            <button aria-label="Profile">
+                <i data-lucide="user" width="20" height="20"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- ── HERO ── -->
+<section class="hero">
+    <img id="hero-img"
+        src="https://images.unsplash.com/photo-1556906781-9a412961c28c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+        alt="Running Shoes in Action" class="hero-img">
+    <div class="hero-content">
+        <p class="hero-eyebrow">New Arrivals 2026</p>
+        <h1 class="hero-title">
+            ENGINEERED FOR <br>UNMATCHED COMFORT
+        </h1>
+        <div class="hero-cta-group">
+            <a href="https://wa.me/1234567890?text=Hi!%20I'm%20interested%20in%20ordering%20the%20New%20Arrivals%202026%20shoes."
+               target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                Order via WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ── FLASH SALE BANNER ── -->
+<section id="sales-section" class="flash-sale-section">
+    <div class="flash-sale-banner">
+        <!-- Left Info -->
+        <div class="flash-sale-info">
+            <div class="flash-glow-1"></div>
+            <div class="flash-glow-2"></div>
+            <span class="flash-badge">🔥 Flash Sale</span>
+            <h2 class="flash-title">2 Shoes</h2>
+            <div class="flash-pricing">
+                <span class="flash-price">Rs. 2,500</span>
+                <span class="flash-original">Rs. 5,200</span>
+            </div>
+            <p class="flash-desc">
+                Pick any 2 pairs from our exclusive flash sale collection and get both for just
+                <strong>Rs. 2,500</strong>. Limited stock available!
+            </p>
+            <div class="countdown">
+                <div class="countdown-unit">
+                    <span class="countdown-num" id="deal-hours">06</span>
+                    <span class="countdown-label">hrs</span>
+                </div>
+                <div class="countdown-unit">
+                    <span class="countdown-num" id="deal-mins">24</span>
+                    <span class="countdown-label">min</span>
+                </div>
+                <div class="countdown-unit">
+                    <span class="countdown-num" id="deal-secs">00</span>
+                    <span class="countdown-label">sec</span>
+                </div>
+            </div>
+        </div>
+        <!-- Right Images -->
+        <div class="flash-sale-images">
+            <div class="flash-img-wrap">
+                <img id="flash-img-0"
+                    src="image/sale4.jpg"
+                    alt="Sale Shoe 1">
+                <span class="discount-badge">-52%</span>
+            </div>
+            <div class="flash-img-wrap">
+                <img id="flash-img-1"
+                    src="image/sale2.jpg"
+                    alt="Sale Shoe 2">
+                <span class="discount-badge">-55%</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── SPECIAL COLLECTION ── -->
+<section class="special-section">
+    <div class="section-header">
+        <div>
+            <p class="section-eyebrow">Exclusive Drops</p>
+            <h3 class="section-title">Special Collection</h3>
+        </div>
+        <div class="carousel-nav">
+            <button id="special-prev" class="carousel-btn" aria-label="Previous">
+                <i data-lucide="arrow-left" width="20" height="20"></i>
+            </button>
+            <button id="special-next" class="carousel-btn" aria-label="Next">
+                <i data-lucide="arrow-right" width="20" height="20"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="special-carousel" class="special-carousel no-scrollbar">
+
+        <!-- Special Item 1 -->
+        <div class="special-card card-red">
+            <div class="special-card-bg"></div>
+            <div class="special-card-watermark">AIR</div>
+            <img id="special-img-0"
+                src="image/special1.jpg"
+                alt="Inferno Red" class="special-card-img">
+            <div class="special-card-info">
+                <h4 id="special-name-0" class="special-card-name">Inferno Red</h4>
+                <p class="special-card-sub">Limited Edition Release</p>
+            </div>
+        </div>
+
+        <!-- Special Item 2 -->
+        <div class="special-card card-green">
+            <div class="special-card-bg"></div>
+            <div class="special-card-watermark">NEON</div>
+            <img id="special-img-1"
+                src="image/special2.jpg"
+                alt="Neon Pulse" class="special-card-img">
+            <div class="special-card-info">
+                <h4 id="special-name-1" class="special-card-name">Neon Pulse</h4>
+                <p class="special-card-sub">Track Ready Series</p>
+            </div>
+        </div>
+
+        <!-- Special Item 3 -->
+        <div class="special-card card-blue">
+            <div class="special-card-bg"></div>
+            <div class="special-card-watermark">CORE</div>
+            <img id="special-img-2"
+                src="image/special3.jpg"
+                alt="Cobalt Core" class="special-card-img">
+            <div class="special-card-info">
+                <h4 id="special-name-2" class="special-card-name">Cobalt Core</h4>
+                <p class="special-card-sub">Urban Explorer</p>
+            </div>
+        </div>
+
+        <!-- Special Item 4 -->
+        <div class="special-card card-amber">
+            <div class="special-card-bg"></div>
+            <div class="special-card-watermark">FLARE</div>
+            <img id="special-img-3"
+                src="image/specail4.jpg"
+                alt="Solar Flare" class="special-card-img">
+            <div class="special-card-info">
+                <h4 id="special-name-3" class="special-card-name">Solar Flare</h4>
+                <p class="special-card-sub">Summer Collection</p>
+            </div>
+        </div>
+
+        <!-- Special Item 5 -->
+        <div class="special-card card-fuchsia">
+            <div class="special-card-bg"></div>
+            <div class="special-card-watermark">VOID</div>
+            <img id="special-img-4"
+                src="image/special5.jpg"
+                alt="Void Walker" class="special-card-img">
+            <div class="special-card-info">
+                <h4 id="special-name-4" class="special-card-name">Void Walker</h4>
+                <p class="special-card-sub">Midnight Series</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ── MEN'S SECTION ── -->
+<section id="men-section" class="collection-section">
+    <div class="section-header">
+        <div>
+            <p class="section-eyebrow red">New Season</p>
+            <h3 class="section-title">Men's Collection</h3>
+        </div>
+    </div>
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-img-wrap">
+                <img id="men-img-0"
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Men's Running Shoe">
+                <div class="product-img-overlay"></div>
+                <span class="product-badge badge-new">New</span>
+            </div>
+            <h4 id="men-name-0" class="product-name">Velocity Knit Runner</h4>
+        </div>
+        <div class="product-card">
+            <div class="product-img-wrap">
+                <img id="men-img-1"
+                    src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Men's Sport Shoe">
+                <div class="product-img-overlay"></div>
+                <span class="product-badge badge-bestseller">Best Seller</span>
+            </div>
+            <h4 id="men-name-1" class="product-name">Kinetic Force Mid</h4>
+        </div>
+        <div class="product-card">
+            <div class="product-img-wrap">
+                <img id="men-img-2"
+                    src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Men's Casual Shoe">
+                <div class="product-img-overlay"></div>
+            </div>
+            <h4 id="men-name-2" class="product-name">Cobalt Core Street</h4>
+        </div>
+        <div class="product-card">
+            <div class="product-img-wrap">
+                <img id="men-img-3"
+                    src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Men's Formal Shoe">
+                <div class="product-img-overlay"></div>
+            </div>
+            <h4 id="men-name-3" class="product-name">Solar Flare Classic</h4>
+        </div>
+    </div>
+</section>
+
+<!-- ── WOMEN'S SECTION ── -->
+<section id="women-section" class="collection-section alt-bg">
+    <div class="collection-inner">
+        <div class="section-header">
+            <div>
+                <p class="section-eyebrow red">Trending Now</p>
+                <h3 class="section-title">Women's Collection</h3>
+            </div>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img-wrap">
+                    <img id="women-img-0"
+                        src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Women's Sneaker">
+                    <div class="product-img-overlay"></div>
+                </div>
+                <h4 id="women-name-0" class="product-name">Aero Bloom Runner</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-wrap">
+                    <img id="women-img-1"
+                        src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Women's Fashion Shoe">
+                    <div class="product-img-overlay"></div>
+                </div>
+                <h4 id="women-name-1" class="product-name">Vogue Step Elite</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-wrap">
+                    <img id="women-img-2"
+                        src="https://images.pexels.com/photos/26988384/pexels-photo-26988384.jpeg"
+                        alt="Women's Casual Shoe">
+                    <div class="product-img-overlay"></div>
+                </div>
+                <h4 id="women-name-2" class="product-name">Petal Soft Loafer</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-wrap">
+                    <img id="women-img-3"
+                        src="https://images.unsplash.com/photo-1512374382149-233c42b6a83b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Women's Sport Shoe">
+                    <div class="product-img-overlay"></div>
+                </div>
+                <h4 id="women-name-3" class="product-name">Nova Sport Flex</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── BRAND SECTION ── -->
+<section class="brand-section">
+    <div class="brand-glow"></div>
+    <div class="brand-inner">
+        <div class="brand-heading-wrap">
+            <p class="brand-eyebrow">Authorized Dealer</p>
+            <h3 class="brand-title">Black Horse Shoes</h3>
+        </div>
+        <div class="brand-features">
+            <div class="brand-feature">
+                <div class="brand-icon">
+                    <i data-lucide="hammer" width="40" height="40"></i>
+                </div>
+                <h4>Local Craftsmanship</h4>
+                <p>Every pair is meticulously built by regional artisans who blend time-honored footwear traditions with modern, uncompromising quality standards.</p>
+            </div>
+            <div class="brand-feature">
+                <div class="brand-icon">
+                    <i data-lucide="shield" width="40" height="40"></i>
+                </div>
+                <h4>Durable &amp; Comfortable</h4>
+                <p>Engineered for everyday endurance. Premium, rugged materials pair with cushioned footbeds to keep you moving comfortably from dawn to dusk.</p>
+            </div>
+            <div class="brand-feature">
+                <div class="brand-icon">
+                    <i data-lucide="sparkles" width="40" height="40"></i>
+                </div>
+                <h4>Affordable Style</h4>
+                <p>Get premium, head-turning designs without the luxury markup. Sleek, stylish silhouettes crafted to fit your lifestyle and your budget.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── VALUE PROPOSITION ── -->
+<section class="value-section">
+    <div class="value-grid">
+        <div class="value-item">
+            <div class="value-icon-wrap">
+                <i data-lucide="truck" width="28" height="28"></i>
+            </div>
+            <h4>Express Delivery</h4>
+            <p>Local shipping straight to your doorstep within 24–48 hours.</p>
+        </div>
+        <div class="value-item">
+            <div class="value-icon-wrap">
+                <i data-lucide="shield-check" width="28" height="28"></i>
+            </div>
+            <h4>100% Genuine Quality</h4>
+            <p>Premium local materials, expertly crafted for enduring performance.</p>
+        </div>
+        <div class="value-item">
+            <div class="value-icon-wrap">
+                <i data-lucide="refresh-cw" width="28" height="28"></i>
+            </div>
+            <h4>7-Day Easy Exchange</h4>
+            <p>Hassle-free size and fit swaps with no questions asked.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ── ABOUT US ── -->
+<section id="about-section" class="about-section">
+    <div class="about-inner">
+        <div class="about-img-wrap">
+            <div class="about-img-frame">
+                <img src="image/biswas.jpg" alt="Executive Director &amp; Founder">
+            </div>
+            <div class="about-badge">
+                <p class="about-badge-since">Since</p>
+                <p class="about-badge-year">2015</p>
+            </div>
+        </div>
+        <div class="about-content">
+            <div class="about-quote-mark">"</div>
+            <p class="about-eyebrow">Message From The Founder</p>
+            <h2 class="about-title">Driving Footwear Innovation Across Jhapa</h2>
+            <blockquote class="about-blockquote">
+                "At Modern Shoe Palace, We Welcome to our shoe shop where comfort, quality, and style come together. We offer a carefully selected collection of footwear for men, women, and kids, designed to suit every occasion, from everyday wear to special events. Our goal is to provide customers with durable, fashionable, and affordable shoes that make every step feel confident and comfortable. With friendly service, trusted brands, and the latest trends, we are committed to helping you find the perfect pair for your lifestyle.
+            </blockquote>
+            <div class="about-divider"></div>
+            <div>
+                <h4 class="about-author-name">Executive Director &amp; Founder</h4>
+                <p class="about-author-sub">
+                    Modern Shoe Palace <span>—</span> Mega Complex, Birtamode
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="testimonials-section">
+    <div class="testimonials-heading">
+        <h3>Don't Just Take Our Word</h3>
+    </div>
+    <div class="testimonials-track no-scrollbar">
+        <div class="testimonial-card">
+            <div class="stars">
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+            </div>
+            <h4>"Quality Products Honest Staff"</h4>
+            <p>"Really happy with my purchase from this shoe shop. The quality looks premium, and the shoes fit perfectly. What I liked most was that the staff didn't pressure me to buy anything and honestly suggested what suited me best. Great customer service."</p>
+            <p class="reviewer-name">Naresh Karki</p>
+        </div>
+        <div class="testimonial-card">
+            <div class="stars">
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+            </div>
+            <h4>"Comfortable Shoes Great Service"</h4>
+            <p>"I usually struggle to find shoes that are both comfortable and durable, but this shop surprised me. The staff helped me choose the perfect pair for daily use, and after wearing them for weeks, they still feel great. Prices were reasonable too. Definitely coming back!"</p>
+            <p class="reviewer-name">Anand Gupta</p>
+        </div>
+        <div class="testimonial-card">
+            <div class="stars">
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+                <i data-lucide="star" width="16" height="16" style="fill:#f59e0b"></i>
+            </div>
+            <h4>"Stylish Collection Worth Buying"</h4>
+            <p>"Bought running shoes from here last month, and the experience was excellent from start to finish. The collection was modern, clean, and affordable. Delivery was also faster than expected. You can tell they care about customers and product quality."</p>
+            <p class="reviewer-name">Sachin Basnet</p>
+        </div>
+    </div>
+</section>
+
+<!-- ── STORE LOCATION ── -->
+<section id="location-section" class="location-section">
+    <div class="location-card">
+        <div class="location-info">
+            <h3>Visit Our Flagship</h3>
+            <p>Experience our product. Try on our latest collections and get fitted by our shoes.</p>
+            <div class="location-details">
+                <div class="location-detail">
+                    <div class="detail-icon"><i data-lucide="map-pin" width="20" height="20"></i></div>
+                    <div>
+                        <h4 class="detail-label">Location</h4>
+                        <p class="detail-value">Mega Complex<br>Birtamod, Jhapa<br>Province No. 1, Nepal</p>
+                    </div>
+                </div>
+                <div class="location-detail">
+                    <div class="detail-icon"><i data-lucide="clock" width="20" height="20"></i></div>
+                    <div>
+                        <h4 class="detail-label">Hours</h4>
+                        <p class="detail-value">Tue–Sun: 9AM – 8PM</p>
+                    </div>
+                </div>
+                <div class="location-detail">
+                    <div class="detail-icon"><i data-lucide="phone" width="20" height="20"></i></div>
+                    <div>
+                        <h4 class="detail-label">Contact</h4>
+                        <p class="detail-value">+977 9817057795</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="location-map">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113.96!2d87.9939705!3d26.6436541!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e5ba60599b8081%3A0xf8c4f1a1aa7dfba1!2sMega+complex!5e0!3m2!1sen!2snp!4v1716550000000!5m2!1sen!2snp"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Store Location Map"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+    <div class="footer-inner">
+        <div class="footer-grid">
+            <!-- Brand -->
+            <div>
+                <a href="#" class="footer-brand-name">Modern Shoes Palace</a>
+                <p class="footer-desc">Dear Customer,
+Thank you for choosing us. We are pleased to offer a wide range of quality footwear with the latest styles and comfortable designs at competitive prices. Visit us today and discover the perfect pair for every occasion.</p>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social-link" aria-label="Facebook"><i data-lucide="facebook" width="16" height="16"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Instagram"><i data-lucide="instagram" width="16" height="16"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Twitter"><i data-lucide="twitter" width="16" height="16"></i></a>
+                </div>
+            </div>
+            <!-- Shop -->
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#"><i data-lucide="chevron-right" width="12" height="12"></i> Men's Footwear</a></li>
+                    <li><a href="#"><i data-lucide="chevron-right" width="12" height="12"></i> Women's Footwear</a></li>
+                    <li><a href="#"><i data-lucide="chevron-right" width="12" height="12"></i> Accessories</a></li>
+                    <li><a href="#" class="red"><i data-lucide="chevron-right" width="12" height="12"></i> Outlet Store</a></li>
+                </ul>
+            </div>
+            <!-- Support -->
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#"><i data-lucide="chevron-right" width="12" height="12"></i> Size Guide</a></li>
+                    <li><a href="#"><i data-lucide="chevron-right" width="12" height="12"></i> Return Policy</a></li>
+                    <li><a href="#"><i data-lucide="chevron-right" width="12" height="12"></i> Track Order</a></li>
+                    <li><a href="#"><i data-lucide="chevron-right" width="12" height="12"></i> FAQs</a></li>
+                </ul>
+            </div>
+            <!-- Newsletter -->
+            <div class="footer-col">
+                <h4>Stay Updated</h4>
+                <p class="footer-subscribe-desc">Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+                <div class="footer-subscribe-form">
+                    <input type="email" placeholder="Enter your email address">
+                    <button type="button">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+       
+    </div>
+</footer>
+
+<!-- ── FLOATING SOCIAL BAR ── -->
+<div class="social-bar">
+    <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer"
+        class="social-btn whatsapp" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+        class="social-btn instagram" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+    </a>
+    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+        class="social-btn facebook" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+    </a>
+    <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer"
+        class="social-btn tiktok" aria-label="TikTok">
+        <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.19 8.19 0 004.79 1.53V6.75a4.85 4.85 0 01-1.02-.06z"/></svg>
+    </a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
